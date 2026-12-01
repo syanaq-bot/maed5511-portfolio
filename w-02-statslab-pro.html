@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatsLab Pro · MAED 5511 Portfolio</title>
+<link rel="stylesheet" href="a-base.css">
+<link rel="stylesheet" href="a-interact.css">
+<link rel="stylesheet" href="a-cute.css">
+<link rel="stylesheet" href="a-reflection.css">
+</head>
+<body>
+<div class="paper"></div>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">Yan Siying <span>/ MAED 5511 Portfolio</span></div>
+    <nav class="main">
+      <a href="index.html">About</a>
+      <a href="works.html">Works</a>
+      <a href="reflection.html">Reflection</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<p class="crumb"><a href="index.html">Works</a> &nbsp;/&nbsp; 02</p>
+
+<section class="work-head">
+  <span class="tag shiny" style="display:inline-block;margin-bottom:16px">Shiny app</span>
+  <h1>StatsLab Pro</h1>
+  <div class="meta-row">
+    <span><b>Role</b> App design, statistics, R code</span>
+    <span><b>Tools</b> R, Shiny</span>
+    <span><b>Made</b> Individual</span>
+    <span><b>Year</b> 2025</span>
+  </div>
+</section>
+
+<section class="sec" style="border-top:0;padding-top:0">
+  <div class="work-gallery">
+    <figure class="figure">
+      <img src="i-w02-a.png" alt="">
+      <figcaption>Tab one: a chosen distribution with a draggable interval and its probability</figcaption>
+    </figure>
+    <figure class="figure"><img src="i-w02-b.png" alt=""><figcaption>Tab two: 2,000 resamples of n = 30 from an exponential population</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="split">
+    <div>
+      <p class="sec-num">01</p>
+      <h2>What it is</h2>
+      <p class="body" style="margin-top:18px">A two-tab Shiny application for a probability course. The first tab plots a chosen distribution with a draggable interval and reports P(a ≤ X ≤ b); the second simulates the sampling distribution of the mean for n between 2 and 100 and overlays the normal curve.</p>
+      <p class="body">It was built for a first statistics course, so a student can watch the shape change before meeting the formula.</p>
+    </div>
+    <div>
+      <p class="sec-num">02</p>
+      <h2>What I did</h2>
+      <ul class="plain" style="margin-top:18px">
+        <li>Built both tabs and their controls</li>
+        <li>Implemented the density plots, the shaded interval and P(a ≤ X ≤ b)</li>
+        <li>Ran the CLT simulation for n between 2 and 100 with 2,000 resamples per run</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="narrow">
+    <p class="sec-num">03</p>
+    <h2>What I learned</h2>
+    <div class="callout" style="margin-top:20px">
+      <h4>WHAT MAKING THIS TAUGHT ME</h4>
+      <p style="margin:0">In Shiny I learned what reactive actually means: an output only recalculates when an input it reads has changed, and I had to stop the plots redrawing on every keystroke. I learned tabsetPanel for the two labs, and that a range slider hands back two values, not one. On the R side I learned to shade a probability with polygon() rather than trust a package, and to keep 2,000 resamples fast enough that the button still feels instant.</p>
+    </div>
+  </div>
+</section>
+
+<div class="pager"><a href="w-01-cutting-a-cube.html"><span>← Previous</span><b>Cutting a Cube</b></a><a class="next" href="w-03-koch-snowflake.html"><span>Next →</span><b>Koch Snowflake</b></a></div>
+
+<footer class="site">
+  <p>Yan Siying &nbsp;·&nbsp; MAED, HKUST &nbsp;·&nbsp; MAED 5511 Teaching Mathematics in the Digital Age &nbsp;·&nbsp;
+     <a href="mailto:syanaq@connect.ust.hk">syanaq@connect.ust.hk</a></p>
+</footer>
+</main>
+<script src="a-mathbg.js" defer></script>
+<script src="a-interact.js" defer></script>
+</body>
+</html>

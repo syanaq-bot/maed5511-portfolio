@@ -1,0 +1,39 @@
+/* ---------- reflection page extras ---------- */
+.tool-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{
+  font-weight:800;font-size:12px;letter-spacing:.04em;color:var(--ink);
+  background:var(--yellow);border:2px solid var(--ink);border-radius:999px;padding:7px 14px;
+  box-shadow:2px 2px 0 rgba(35,32,27,.85);transform:rotate(-1deg)
+}
+.chip:nth-child(2n){background:#CFE6C6;transform:rotate(1deg)}
+.chip:nth-child(3n){background:#D8E4F6;transform:rotate(-.5deg)}
+.chip:nth-child(4n){background:#FBD7CB;transform:rotate(.8deg)}
+
+.ref-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.ref-head h2{font-size:clamp(24px,2.8vw,34px)}
+.reflect p b{background:rgba(255,209,102,.55);font-weight:800;padding:0 3px;border-radius:4px}
+
+.beforeafter{display:grid;grid-template-columns:1fr 40px 1fr;align-items:center;gap:10px;margin-top:34px}
+.ba{border:3px solid var(--ink);border-radius:16px;padding:18px 20px;background:var(--paper-2);
+  box-shadow:var(--shadow-sm);transform:rotate(-1deg)}
+.ba-after{background:#EAF5E4;transform:rotate(1deg)}
+.ba-before{opacity:.92}
+.ba-tag{display:inline-block;font:800 10px/1 var(--sans);letter-spacing:.2em;background:var(--ink);
+  color:var(--paper-2);border-radius:6px;padding:5px 8px;margin-bottom:10px}
+.ba p{font-weight:600;color:var(--ink-2);font-size:15px;line-height:1.5}
+.ba-arrow{text-align:center;font-size:24px;font-weight:900;color:var(--coral)}
+
+.tool-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.tool-card{border:3px solid var(--ink);border-radius:16px;background:var(--paper-2);padding:16px 16px 18px;
+  box-shadow:var(--shadow-sm);transition:transform .3s var(--ease)}
+.tool-card:hover{transform:translateY(-4px) rotate(-1deg)}
+.tool-name{display:inline-block;font-weight:900;font-size:13px;letter-spacing:.06em;margin-bottom:8px;
+  color:var(--ink);border-bottom:3px solid var(--yellow);padding-bottom:3px}
+.tool-card p{font-size:13px;line-height:1.5;color:var(--ink-2);font-weight:600}
+
+@media (max-width:900px){
+  .beforeafter{grid-template-columns:1fr}
+  .ba-arrow{transform:rotate(90deg)}
+  .tool-cards{grid-template-columns:1fr 1fr}
+}
+@media print{.chip,.tool-card,.ba{box-shadow:none;transform:none}}
